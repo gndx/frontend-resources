@@ -13,4 +13,5 @@ Boilerplate con Next.js configurado con Redux Saga como middleware, y con estruc
 [Ir al Repositorio](https://github.com/josealvaradoo/next-saga-boilerplate)
 
 - [Collection of resources from the CodeBookClub](https://github.com/sneyderdev/codebookclub-resources)
+- [BestJSON](https://bestjson.com/) - Free browser tools to format, validate, repair and compare JSON locally.
 
